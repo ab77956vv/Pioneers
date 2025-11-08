@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وكالة الرواد للسفريات وخدمات الحج والعمرة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-spinner"></div>
+        <div class="loading-text">جاري التحميل...</div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="العودة للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <header class="header">
+        <div class="logo-container">
+            <div class="logo-with-icon">
+                <div class="agency-logo" onclick="showToast('مرحباً بكم في وكالة الرواد')">
+                    وكالة الرواد
+                </div>
+                <div class="logo">
+                    <i class="fas fa-plane-departure"></i> وكالة الرواد للسفريات وخدمات الحج والعمرة
+                </div>
+            </div>
+            <p class="tagline">نحو رحلة إيمانية لا تُنسى... نُحقق أحلامكم باحترافية وأمان</p>
+        </div>
+    </header>
+
+    <section class="services-section">
+        <h2 class="section-title">خدماتنا المميزة</h2>
+        <div class="services-grid">
+            <div class="service-card" onclick="showToast('خدمة الحج والعمرة - نُحقق حلمكم')">
+                <div class="icon-wrapper">
+                    <i class="fas fa-kaaba"></i>
+                </div>
+                <h3 class="service-title">الحج والعمرة</h3>
+                <p class="service-description">برامج حج وعمرة شاملة مع أفضل الخدمات والإقامة الفاخرة</p>
+            </div>
+
+            <div class="service-card" onclick="showToast('خدمة تذاكر الطيران - أفضل الأسعار')">
+                <div class="icon-wrapper">
+                    <i class="fas fa-plane"></i>
+                </div>
+                <h3 class="service-title">تذاكر الطيران</h3>
+                <p class="service-description">حجز تذاكر السفر الدولية والداخلية بأفضل الأسعار</p>
+            </div>
+
+            <div class="service-card" onclick="showToast('خدمة النقل - راحة وأمان')">
+                <div class="icon-wrapper">
+                    <i class="fas fa-bus"></i>
+                </div>
+                <h3 class="service-title">النقل الداخلي والدولي</h3>
+                <p class="service-description">خدمات نقل مريحة بدرجات مختلفة لجميع الوجهات</p>
+            </div>
+
+            <div class="service-card" onclick="showToast('خدمة التأشيرات - بسرعة وسهولة')">
+                <div class="icon-wrapper">
+                    <i class="fas fa-passport"></i>
+                </div>
+                <h3 class="service-title">تخليص معاملات التأشيرات</h3>
+                <p class="service-description">استخراج التأشيرات في أسرع وقت ممكن</p>
+            </div>
+
+            <div class="service-card" onclick="showToast('خدمة الفنادق - إقامة مريحة')">
+                <div class="icon-wrapper">
+                    <i class="fas fa-hotel"></i>
+                </div>
+                <h3 class="service-title">حجز الفنادق</h3>
+                <p class="service-description">حجز فنادق في مكة المكرمة والمدينة المنورة وجميع الوجهات</p>
+            </div>
+
+            <div class="service-card" onclick="showToast('برامج رمضان - روحانيات وبركات')">
+                <div class="icon-wrapper">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <h3 class="service-title">برامج رمضان</h3>
+                <p class="service-description">رعاية وتنظيم برامج رمضانية مميزة</p>
+            </div>
+
+            <div class="service-card" onclick="showToast('خدمة الجوازات - معاملات سريعة')">
+                <div class="icon-wrapper">
+                    <i class="fas fa-id-card"></i>
+                </div>
+                <h3 class="service-title">الجوازات</h3>
+                <p class="service-description">استخراج وتجديد الجوازات بكل سهولة ويسر</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-container">
+            <h2 class="section-title">تواصل معنا</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:+967712599766" class="phone-number">+967 712 599 766</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>صنعاء - هايل - شارع الرباط<br>جوار برج صنعاء</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <p>نعمل على مدار الساعة<br>لخدمتكم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2024 وكالة الرواد للسفريات وخدمات الحج والعمرة - جميع الحقوق محفوظة</p>
+        <div class="developer-info">
+            <i class="fas fa-code"></i> تطوير: عبدالرحمن صالح الجبرني |
+            <i class="fas fa-phone"></i> 779561877
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
